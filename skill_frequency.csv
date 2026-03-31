@@ -1,0 +1,33 @@
+Skill,Count,Percentage,Category
+SQL,463,92.6,Core
+Python,431,86.2,Core
+Communication,423,84.6,Soft Skills
+Problem Solving,392,78.4,Soft Skills
+Excel,389,77.8,Core
+Data Visualization,374,74.8,Core
+Teamwork,348,69.6,Soft Skills
+Statistics,322,64.4,Core
+Attention to Detail,317,63.4,Soft Skills
+Critical Thinking,308,61.6,Soft Skills
+Pandas,292,58.4,Python Libs
+Tableau,269,53.8,BI Tools
+PostgreSQL,264,52.8,Databases
+Power BI,254,50.8,BI Tools
+Stakeholder Management,218,43.6,Soft Skills
+MySQL,216,43.2,Databases
+AWS,211,42.2,Cloud
+NumPy,207,41.4,Python Libs
+BigQuery,203,40.6,Cloud
+Google Data Studio,192,38.4,BI Tools
+Matplotlib,190,38.0,Python Libs
+GCP,183,36.6,Cloud
+Azure,160,32.0,Cloud
+Snowflake,155,31.0,Cloud
+Seaborn,152,30.4,Python Libs
+Scikit-learn,144,28.8,Python Libs
+MongoDB,135,27.0,Databases
+Spark,133,26.6,Databases
+Looker,123,24.6,BI Tools
+Redshift,110,22.0,Cloud
+Metabase,108,21.6,BI Tools
+Kafka,91,18.2,Databases
